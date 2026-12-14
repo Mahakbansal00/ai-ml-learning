@@ -2,9 +2,9 @@
 user=int(input("enter a number"))
 t=[i*user for i in range(1,11)]
 print(t)
-with open("/Users/mahak/Desktop/ai-ml-learning/Day-07-Advance/questions/table.txt","a")as f:#a is append mode
+with open("/Users/mahak/Desktop/ai-ml-learning/Day-07-Advance/questions/Tables.txt","a")as f:#a is append mode
     f.write(str(t))
-    f.write("\n")
+    f.write('\n')
 #List comprehension se 1–10 tak ke numbers ke squares ki list banao. Output [1, 4, 9, 16, ...100] aana chahiye.
 s=[i*i for i in range(1,11)]
 print(s)

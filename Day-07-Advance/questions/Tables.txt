@@ -1,0 +1,4 @@
+#5. Store the multiplication tables generated in problem 3 in a file named Tables.txt.
+
+[4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
+[3, 6, 9, 12, 15, 18, 21, 24, 27, 30]
