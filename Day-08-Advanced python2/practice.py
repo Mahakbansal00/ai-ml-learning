@@ -23,3 +23,10 @@ from functools import reduce
 l=[1,3,4,8,60,5]
 c=reduce(max,l)
 print(c)
+#6. Run pip freeze for the system interpreter. Take the contents and create a similar vir tualenv.
+"""
+pip.freeze > name.txt
+virtualene mahak
+mahak\scripts\activate.ps1
+pip install -r \req2.txt\
+"""
