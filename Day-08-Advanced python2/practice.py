@@ -19,3 +19,7 @@ a=filter(lambda a:a%5==0,l1)
 print(list(a))
 
 #5. Write a program to find the maximum of the numbers in a list using the reduce function.
+from functools import reduce
+l=[1,3,4,8,60,5]
+c=reduce(max,l)
+print(c)
